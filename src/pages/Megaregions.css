@@ -1,0 +1,56 @@
+.mega__quote {
+  font-size: 1rem;
+  color: var(--ink-mid);
+  line-height: 1.8;
+  border-left: 3px solid var(--teal);
+  padding: 1.25rem 1.75rem;
+  background: var(--white);
+  border-radius: 0 8px 8px 0;
+  margin-bottom: 2.5rem;
+  font-style: italic;
+}
+
+.mega__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+.char-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.75rem;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.char-card:hover {
+  border-color: var(--teal-light);
+  transform: translateY(-3px);
+}
+
+.char-card__dot {
+  display: block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--teal);
+  margin-bottom: 1rem;
+}
+
+.char-card__title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 0.5rem;
+}
+
+.char-card__desc {
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+  line-height: 1.65;
+}
+
+@media (max-width: 640px) {
+  .mega__grid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,5 @@
+.contact__placeholder {
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+  font-style: italic;
+}
