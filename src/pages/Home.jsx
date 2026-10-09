@@ -6,11 +6,11 @@ import './Home.css'
 const BASE = import.meta.env.BASE_URL
 
 const institutionLogos = [
-  { name: 'BeST Cluster',     file: 'BeST Logo.png' },
-  { name: 'IISc Bangalore',   file: 'IISC logo.png' },
-  { name: 'IIIT Bangalore',   file: 'iiitb logo.png' },
-  { name: 'Klemove',          file: 'Klemove logo.png' },
-  { name: 'Web Science Lab',  file: 'wsl logo.jpeg' },
+  { name: 'BeST Cluster',     file: 'BeST_Logo.png' },
+  { name: 'IISc Bangalore',   file: 'IISC_logo.png' },
+  { name: 'IIIT Bangalore',   file: 'iiitb_logo.png' },
+  { name: 'Klemove',          file: 'Klemove_logo.png' },
+  { name: 'Web Science Lab',  file: 'wsl_logo.jpeg' },
 ]
 
 const objectives = [
