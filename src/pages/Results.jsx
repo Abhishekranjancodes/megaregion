@@ -445,10 +445,10 @@ function MapView({ activeCases, colorMetric, viewMode, showBuffers, onCityClick,
       tileAttr = '© NASA EOSDIS GIBS · VIIRS Black Marble'
       tileOpts = { maxZoom: 8, minZoom: 1, bounds: [[-85, -180], [85, 180]] }
     } else {
-      // Plain + Heatmap share the CARTO light basemap so the heatmap layer
+      // Plain + Heatmap share the OSM basemap so the heatmap layer
       // sits on top of normal map context (state borders, place names).
-      tileUrl = 'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png'
-      tileAttr = '© OSM © CARTO'
+      tileUrl = 'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png'
+      tileAttr = '© OpenStreetMap contributors'
     }
     layersRef.current.tiles = L.tileLayer(tileUrl, { attribution: tileAttr, ...tileOpts }).addTo(map)
 

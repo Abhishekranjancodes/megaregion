@@ -3,6 +3,16 @@ import { Link } from 'react-router-dom'
 import useReveal from '../components/useReveal'
 import './Home.css'
 
+const BASE = import.meta.env.BASE_URL
+
+const institutionLogos = [
+  { name: 'BeST Cluster',     file: 'BeST Logo.png' },
+  { name: 'IISc Bangalore',   file: 'IISC logo.png' },
+  { name: 'IIIT Bangalore',   file: 'iiitb logo.png' },
+  { name: 'Klemove',          file: 'Klemove logo.png' },
+  { name: 'Web Science Lab',  file: 'wsl logo.jpeg' },
+]
+
 const objectives = [
   'Identify and delineate megaregional urban clusters in South India using spatial and demographic data.',
   'Analyze existing transportation networks and assess multi-modal connectivity between major urban centres.',
@@ -18,6 +28,22 @@ export default function Home() {
 
   return (
     <div className="page">
+
+      {/* INSTITUTION LOGOS */}
+      <section className="logos-strip">
+        <div className="logos-strip__row">
+          {institutionLogos.map((inst) => (
+            <div key={inst.name} className="logos-strip__item">
+              <img
+                src={`${BASE}images/${encodeURIComponent(inst.file)}`}
+                alt={inst.name}
+                className="logos-strip__img"
+              />
+              <span className="logos-strip__name">{inst.name}</span>
+            </div>
+          ))}
+        </div>
+      </section>
 
       {/* HERO */}
       <section className="hero">
@@ -39,6 +65,7 @@ export default function Home() {
           </Link>
         </div>
       </section>
+
 
       {/* ABOUT */}
       <section className="section section--alt">
