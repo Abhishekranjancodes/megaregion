@@ -3,3 +3,109 @@
   color: var(--ink-soft);
   font-style: italic;
 }
+
+/* ── Contact Card ──────────────────────────────────────────────────────── */
+
+.contact-card {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  background: var(--white);
+  border: 1px solid var(--teal);
+  border-radius: 12px;
+  padding: 1.75rem 2rem;
+  max-width: 600px;
+}
+
+.contact-card__body {
+  flex: 1;
+}
+
+.contact-photo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: var(--teal-pale);
+  border: 2px dashed var(--teal);
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.contact-photo__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+.contact-photo--placeholder {
+  color: var(--teal);
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.member-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 0.25rem;
+}
+
+.member-role {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--teal);
+  margin: 0 0 0.2rem;
+}
+
+.member-dept {
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+  margin: 0 0 0.75rem;
+}
+
+.member-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.link-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.78rem;
+  font-weight: 500;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--teal-light);
+  color: var(--teal);
+  text-decoration: none;
+  transition: background 0.15s, color 0.15s;
+}
+
+.link-badge:hover {
+  background: var(--teal);
+  color: #fff;
+}
+
+.link-badge__icon {
+  font-size: 0.85em;
+}
+
+@media (max-width: 600px) {
+  .contact-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .contact-card .member-links {
+    justify-content: center;
+  }
+}

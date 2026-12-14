@@ -93,7 +93,7 @@ const pastMembers = [
 
 const contact = {
   name: 'Dr. Nidhya Nadarajan Joghee',
-  role: 'Project Manager – Strategy',
+  role: 'Senior Manager - Strategy and Programs',
   dept: 'Bengaluru Science and Technology Cluster, IISc',
   linkedin: 'https://www.linkedin.com/in/dr-nidhya-nadarajan-joghee-phd-01902138/',
   email: 'nidhya.nadarajan@bestkc.in',
@@ -267,10 +267,6 @@ export default function Team() {
               <PastMemberCard key={i} member={m} delay={i * 80} />
             ))}
           </div>
-
-          {/* Contact */}
-          <SectionHeading title="Contact" delay={0} />
-          <ContactCard />
         </div>
       </section>
     </div>

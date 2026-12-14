@@ -2,6 +2,7 @@ import React from 'react'
 import { Routes, Route } from 'react-router-dom'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
+import FundedBy from './components/FundedBy'
 import Home from './pages/Home'
 import Megaregions from './pages/Megaregions'
 import Results from './pages/Results'
@@ -19,6 +20,7 @@ export default function App() {
         <Route path="/team" element={<Team />} />
         <Route path="/contact" element={<Contact />} />
       </Routes>
+      <FundedBy />
       <Footer />
     </>
   )

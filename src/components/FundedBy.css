@@ -1,0 +1,31 @@
+.funded-by {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 3rem 2rem;
+  background: var(--surface, #f7f9fb);
+  border-top: 1px solid var(--border, #e4eaef);
+  text-align: center;
+}
+
+.funded-by__logo {
+  height: 72px;
+  width: auto;
+  object-fit: contain;
+}
+
+.funded-by__text {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--teal);
+  letter-spacing: 0.01em;
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .funded-by__logo { height: 54px; }
+  .funded-by__text  { font-size: 1rem; }
+}
